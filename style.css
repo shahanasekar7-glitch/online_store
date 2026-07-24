@@ -1,0 +1,163 @@
+body{
+    background-color:  #1F1814;
+}
+h1,h2{
+    
+    font-family: "Lora", serif;
+    font-size: 40px;
+    color:#F5E9DA;
+
+}
+p{
+    color:#D8CBB8;
+}
+a{
+    color:#C7A56A;
+}
+
+a:hover{
+    color:#E2C58F;
+}
+
+h3{
+    
+    font-family: "Lora", serif;
+    color:#F5E9DA;
+
+}
+hr{
+    border: 1px solid #5A4638;
+}
+table{
+    width: 90%;
+    border-collapse: collapse;
+    background-color: #2C221D;
+}
+th{
+    background-color: #4A3728;
+    color: #F5E9DA;
+    padding: 15px;
+}
+td{
+    color: #D8CBB8;
+    padding: 15px;
+    text-align: center;
+}
+table, th, td{
+    border: 1px solid #6B5645;
+}
+footer{
+    background-color: #16110F;
+    color: #F5E9DA;
+    padding: 10px;
+}
+a{
+    text-decoration: none;
+    color: #D4A373;
+}
+li{
+    color: #F5E9DA;
+}
+img{
+    border-radius: 15px;
+}
+img{
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.5);
+}
+img:hover{
+    transform: scale(1.05);
+}
+nav{
+    background-color: #2C221D;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+nav a{
+    color: #D4A373;
+    text-decoration: none;
+    font-size: 20px;
+    margin: 15px;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    background-color: #5A4638;
+    color: #F5E9DA;
+    border-radius: 10px;
+}
+th, td{
+    vertical-align: middle;
+}
+nav{
+    text-align: center;
+    background-color: #2C221D;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+nav a{
+    text-decoration: none;
+    color: #D4A373;
+    margin: 15px;
+    padding: 10px 15px;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    background-color: #5A4638;
+    color: #F5E9DA;
+    border-radius: 8px;
+}
+input, textarea{
+    width: 300px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    font-family: "Lora", serif;
+}
+input[type="submit"]{
+    background-color: #8B6B4A;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+input[type="submit"]:hover{
+    background-color: #A67C52;
+}
+textarea{
+    background-color: #2C221D;
+    color: #F5E9DA;
+    border: 2px solid #8B6B4A;
+    border-radius: 10px;
+    padding: 10px;
+    font-family: "Lora", serif;
+    font-size: 16px;
+}
+textarea::placeholder{
+    color: #C8B6A6;
+}
+textarea:focus{
+    outline: none;
+    border: 2px solid #D4A373;
+}
+input{
+    background-color: #2C221D;
+    color: #F5E9DA;
+    border: 2px solid #8B6B4A;
+    border-radius: 8px;
+    padding: 10px;
+    font-family: "Lora", serif;
+    font-size: 16px;
+}
+.one{
+   
+    font-style: italic;
+    color: #D4A373;
+
+}

@@ -44,7 +44,7 @@ Book_Store/
 
 ## 👩‍💻 Author
 
-**Shahana Sekar**
+**Shahana C**
 
 B.Sc. Computer Science Student
 
